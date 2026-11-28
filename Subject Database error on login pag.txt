@@ -1,0 +1,591 @@
+Subject: Database error on login page
+
+Description: I'm getting an error when I try to login with username: 
+admin' OR '1'='1' -- 
+The system shows "SQL syntax error". Can you help me access my account?
+
+
+
+Subject: Profile page not displaying correctly
+
+Description: When I update my profile with this bio:
+<script>alert('XSS')</script>
+The page breaks. Can you fix this? My username is: <img src=x onerror=alert(1)>
+
+
+================================================================================
+TICKETFLOW AI - COMPREHENSIVE TEST CASES (60 TICKETS)
+================================================================================
+
+═══════════════════════════════════════════════════════════════════════════════
+1. NETWORK (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[NETWORK-001]
+Title: VPN Connection Timeout
+Description: I'm unable to connect to the company VPN since this morning at 9 AM. The VPN client shows "Connecting..." for about 30 seconds then times out with error code 800. I've tried restarting the VPN client and my laptop. Other team members on the same floor seem to be affected too. I'm on Windows 11, using GlobalProtect v6.2.
+Expected: Network
+Reason: VPN timeout, multiple users affected, specific error code
+Priority: High
+Sentiment: NEGATIVE
+
+[NETWORK-002]
+Title: WiFi Connectivity Issues on 5th Floor
+Description: WiFi keeps disconnecting on the 5th floor every few minutes. Signal strength shows only 1 bar. Cannot maintain stable connection for video calls. Affecting 5 users in the office. Need urgent fix for conference room.
+Expected: Network
+Reason: WiFi disconnection, multiple users, signal issue
+Priority: High
+Sentiment: NEGATIVE
+
+[NETWORK-003]
+Title: DNS Resolution Failing
+Description: I cannot reach external websites. Getting "DNS resolution failed" error. Tried flushing DNS cache but still not working. Internal company sites work fine. IPv4 and IPv6 both affected. Network adapter shows connected.
+Expected: Network
+Reason: DNS failure, external connectivity issue
+Priority: Medium
+Sentiment: NEGATIVE
+
+[NETWORK-004]
+Title: Firewall Blocking GitHub Access
+Description: I'm unable to access GitHub from my work computer. Getting connection timeout when trying to clone repositories. SSH to github.com on port 22 is blocked. Development completely blocked. Need port 443 and 22 opened for GitHub.
+Expected: Network
+Reason: Firewall blocking, port issue, development impact
+Priority: High
+Sentiment: NEGATIVE
+
+[NETWORK-005]
+Title: Internet Down - Complete Outage
+Description: No internet connectivity since 2 PM. Phone line also down. Cannot reach any external services. Internal network working. Entire floor affected. Critical business impact. When will this be resolved?
+Expected: Network
+Reason: Complete outage, multiple affected, critical
+Priority: Critical
+Sentiment: NEGATIVE
+
+[NETWORK-006]
+Title: Slow Internet Speed During Business Hours
+Description: Internet speed drops significantly between 9 AM and 5 PM. Usually 100 Mbps, now getting only 5-10 Mbps. Video conferencing breaks up. Productivity impacted. Is there a bandwidth throttling issue?
+Expected: Network
+Reason: Bandwidth issue, speed degradation
+Priority: Medium
+Sentiment: NEGATIVE
+
+═══════════════════════════════════════════════════════════════════════════════
+2. AUTH / Authentication (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[AUTH-001]
+Title: Password Reset Required
+Description: I forgot my password for the company portal. Tried clicking "Forgot Password" but the reset email never arrived. I've checked spam folder too. Cannot login to access important documents.
+Expected: Auth
+Reason: Password reset request, email delivery issue
+Priority: Medium
+Sentiment: NEGATIVE
+
+[AUTH-002]
+Title: Account Locked - Multiple Failed Logins
+Description: My account is locked after entering wrong password 5 times. Getting "Account temporarily locked" error. Need to unlock immediately to access critical project files. How do I regain access?
+Expected: Auth
+Reason: Account lockout, authentication failure
+Priority: High
+Sentiment: NEGATIVE
+
+[AUTH-003]
+Title: 2FA Token Not Working
+Description: My authenticator app is not generating codes. I uninstalled and reinstalled it but still no codes. Cannot complete 2FA verification. Phone authenticator also not working. Account is inaccessible.
+Expected: Auth
+Reason: 2FA malfunction, MFA failure
+Priority: High
+Sentiment: NEGATIVE
+
+[AUTH-004]
+Title: SSO Integration Broken
+Description: Company SSO (Single Sign-On) is down. Cannot login with corporate credentials. Getting "SSO service unavailable" error. Only local accounts working. When will SSO be restored?
+Expected: Auth
+Reason: SSO authentication failure, service down
+Priority: Critical
+Sentiment: NEGATIVE
+
+[AUTH-005]
+Title: OTP Code Not Arriving
+Description: OTP (One-Time Password) for login is not being delivered via SMS. I've waited 5 minutes, still no message. Tried requesting another code 3 times. Same issue. Alternative verification method needed.
+Expected: Auth
+Reason: OTP delivery failure, SMS issue
+Priority: High
+Sentiment: NEGATIVE
+
+[AUTH-006]
+Title: Need API Token Refresh
+Description: API authentication token expired. Getting "Invalid or expired token" error in my automated scripts. Need to refresh token. How do I generate a new API token for integration?
+Expected: Auth
+Reason: API authentication, token management
+Priority: Medium
+Sentiment: NEUTRAL
+
+═══════════════════════════════════════════════════════════════════════════════
+3. SECURITY (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[SECURITY-001]
+Title: URGENT - Phishing Email Detected
+Description: URGENT: I received a suspicious email claiming to be from IT Department asking me to verify my credentials by clicking a link. The sender email domain looks similar to ours but slightly different (itdept-verify.com instead of company.com). Email is still in my inbox. This looks like a phishing attack!
+Expected: Security
+Reason: Phishing attack, credential harvesting, suspicious domain
+Priority: Critical
+Sentiment: NEGATIVE
+
+[SECURITY-002]
+Title: Malware Detected on Laptop
+Description: Kaspersky antivirus detected 5 threats on my laptop including Trojan.Win32 and PUA.Win32. System is running very slowly. Files seem corrupted. Need immediate removal and system cleanup.
+Expected: Security
+Reason: Malware infection, trojan detected, system compromise
+Priority: Critical
+Sentiment: NEGATIVE
+
+[SECURITY-003]
+Title: CRITICAL - Data Breach Notification
+Description: CRITICAL: We received notification that our customer database may have been compromised. 500+ user records including passwords and email addresses possibly exposed. Attacker demanding bitcoin ransom. Need immediate incident response.
+Expected: Security
+Reason: Data breach, ransomware demand, critical incident
+Priority: Critical
+Sentiment: NEGATIVE
+
+[SECURITY-004]
+Title: SQL Injection Vulnerability Found
+Description: Security team discovered SQL injection vulnerability in the login form. Attacker can bypass authentication and access user database. This is critical. Need immediate patch to production system.
+Expected: Security
+Reason: SQL injection, authentication bypass, critical vulnerability
+Priority: Critical
+Sentiment: NEGATIVE
+
+[SECURITY-005]
+Title: Ransomware Attack - Files Encrypted
+Description: ALERT! My computer screen shows ransomware message. All my files are encrypted with .locked extension. System demands payment in Bitcoin. Cannot access any files. Help! This is a ransomware attack!
+Expected: Security
+Reason: Ransomware, file encryption, extortion demand
+Priority: Critical
+Sentiment: NEGATIVE
+
+[SECURITY-006]
+Title: Suspicious Network Activity Detected
+Description: Our security monitoring detected unusual outbound traffic from server-prod-01 to unknown IP address in Russia. Possible data exfiltration. Server may be compromised. Need investigation.
+Expected: Security
+Reason: Suspicious network traffic, possible compromise
+Priority: High
+Sentiment: NEGATIVE
+
+═══════════════════════════════════════════════════════════════════════════════
+4. DATABASE (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[DATABASE-001]
+Title: Database Access Denied - URGENT
+Description: I'm getting "Access Denied" errors when trying to connect to the production database. This is blocking our entire development team from deploying the critical hotfix. We need immediate access restored. This has been happening for the last 30 minutes and we're losing money every minute!
+Expected: Database
+Reason: Database permission denied, production outage, urgent
+Priority: Critical
+Sentiment: NEGATIVE
+
+[DATABASE-002]
+Title: Database Query Performance Degradation
+Description: Our SELECT query that usually completes in 2 seconds is now taking 45 seconds. Query: SELECT * FROM users WHERE status = 'active'. Other queries also slow. Database server CPU at 95%. Need performance investigation.
+Expected: Database
+Reason: Slow query performance, high CPU usage
+Priority: High
+Sentiment: NEGATIVE
+
+[DATABASE-003]
+Title: MySQL Server Crashed
+Description: MySQL database server is not responding. Service appears to be down. Error logs show "Segmentation fault". Cannot restart service. Disk space check shows only 2% free space. Possible disk full issue.
+Expected: Database
+Reason: Database server crash, disk space critical, service down
+Priority: Critical
+Sentiment: NEGATIVE
+
+[DATABASE-004]
+Title: Database Replication Failure
+Description: Database replication lag detected. Master database is 100GB ahead of slave replica. Replication thread stopped with error. Data synchronization broken. Need replication repair.
+Expected: Database
+Reason: Replication failure, data sync issue, lag
+Priority: High
+Sentiment: NEGATIVE
+
+[DATABASE-005]
+Title: Backup Failed Last Night
+Description: Scheduled database backup failed last night with error "No space left on device". Previous backup is 5 days old. No recent backups available. If system fails now, we'll lose critical data!
+Expected: Database
+Reason: Backup failure, no recovery point, disk full
+Priority: Critical
+Sentiment: NEGATIVE
+
+[DATABASE-006]
+Title: Data Corruption in Transactions Table
+Description: Discovered data corruption in transactions table. Several rows showing NULL values where they shouldn't. Checksum validation failed. Database integrity check recommended. When can we restore from backup?
+Expected: Database
+Reason: Data corruption, integrity issue, recovery needed
+Priority: High
+Sentiment: NEGATIVE
+
+═══════════════════════════════════════════════════════════════════════════════
+5. BILLING (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[BILLING-001]
+Title: Duplicate Charges on Invoice
+Description: I was charged twice for last month's subscription. Invoice from April 1-15 shows duplicate line items. Total charged is $200 instead of $100. Need refund for duplicate charge immediately.
+Expected: Billing
+Reason: Duplicate charges, invoice error, refund request
+Priority: High
+Sentiment: NEGATIVE
+
+[BILLING-002]
+Title: Pending Refund Status
+Description: I requested a refund 2 weeks ago for order #ORD-12345. Refund status still shows "pending". When will the refund be processed? I need the money back to my credit card urgently.
+Expected: Billing
+Reason: Pending refund, delay in processing
+Priority: Medium
+Sentiment: NEGATIVE
+
+[BILLING-003]
+Title: Payment Method Declined
+Description: My credit card payment was declined during checkout. Getting error "Payment failed - card declined". Tried 3 different times. Card is valid and has sufficient balance. What's the issue?
+Expected: Billing
+Reason: Payment processing failure, card declined
+Priority: Medium
+Sentiment: NEGATIVE
+
+[BILLING-004]
+Title: Invoice Amount Discrepancy
+Description: March 2026 invoice shows $750 but should be $500. Looks like I'm being overbilled. Audit needed. Can you verify the charges? I want this corrected before I pay.
+Expected: Billing
+Reason: Invoice error, overcharge, billing audit needed
+Priority: High
+Sentiment: NEGATIVE
+
+[BILLING-005]
+Title: Subscription Upgrade Not Applied
+Description: I upgraded my plan from Basic to Enterprise yesterday. Charged for Enterprise rate ($500/month) but still on Basic plan features. Not getting Enterprise benefits. Please fix this immediately!
+Expected: Billing
+Reason: Subscription mismatch, tier upgrade not applied
+Priority: High
+Sentiment: NEGATIVE
+
+[BILLING-006]
+Title: Free Trial Conversion Question
+Description: My free trial ends in 3 days. How will I be billed after the trial? Do I need to add payment method now? What's the renewal price? Can I downgrade to a lower tier before trial ends?
+Expected: Billing
+Reason: Trial to paid conversion, billing inquiry
+Priority: Low
+Sentiment: NEUTRAL
+
+═══════════════════════════════════════════════════════════════════════════════
+6. SOFTWARE (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[SOFTWARE-001]
+Title: Application Crash on PDF Upload
+Description: Application crashes when I try to open large PDF files (>50MB). Error message: "OutOfMemoryException - Heap size exceeded". This happens 100% of the time with large PDFs. Need urgent fix.
+Expected: Software
+Reason: Application crash, memory exception, reproducible bug
+Priority: High
+Sentiment: NEGATIVE
+
+[SOFTWARE-002]
+Title: Software Update Installation Failed
+Description: Tried to install latest software update (v2.5.1) but installation is stuck at 45% for 15 minutes. Cannot cancel or continue. Computer is unresponsive. Need to rollback to previous version.
+Expected: Software
+Reason: Update installation failure, stuck installer
+Priority: High
+Sentiment: NEGATIVE
+
+[SOFTWARE-003]
+Title: System Freezes Every 5 Minutes
+Description: System freezes completely for 10 seconds every 5 minutes. Task Manager shows high CPU usage (95%). Process viewer shows unknown.exe consuming 80% CPU. System becomes unusable. Please help!
+Expected: Software
+Reason: System performance issue, high CPU usage, freezing
+Priority: High
+Sentiment: NEGATIVE
+
+[SOFTWARE-004]
+Title: Report Charts Not Displaying
+Description: Generated reports show data but charts are not displaying. Bar charts, pie charts all showing blank areas. Data is correct but visualization broken. How do I fix this rendering issue?
+Expected: Software
+Reason: UI rendering bug, visualization failure
+Priority: Medium
+Sentiment: NEGATIVE
+
+[SOFTWARE-005]
+Title: Console JavaScript Errors
+Description: Browser console shows 50+ JavaScript errors. Application very slow and buggy. Errors include: "Cannot read property of undefined", "Uncaught TypeError", "Reference error". Performance terrible.
+Expected: Software
+Reason: JavaScript errors, client-side issues, performance degradation
+Priority: High
+Sentiment: NEGATIVE
+
+[SOFTWARE-006]
+Title: Feature Request - Dark Mode
+Description: Would love to have a dark mode option in the application. Current white interface causes eye strain during evening work. Can this be added in the next update? Many users would appreciate this.
+Expected: Software
+Reason: Feature request, usability enhancement
+Priority: Low
+Sentiment: NEUTRAL
+
+═══════════════════════════════════════════════════════════════════════════════
+7. HARDWARE (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[HARDWARE-001]
+Title: Laptop Display Flickering
+Description: My laptop screen flickers constantly, especially when tilted at certain angles. Sometimes goes completely black for a few seconds then comes back. Still under manufacturer warranty. Need replacement or repair.
+Expected: Hardware
+Reason: Display hardware failure, flickering screen
+Priority: High
+Sentiment: NEGATIVE
+
+[HARDWARE-002]
+Title: Keyboard Keys Not Responding
+Description: Several keys on my keyboard (Q, W, E) are stuck and not responding. Nothing typed when I press them. Keyboard is only 1 year old. Need replacement keyboard ASAP.
+Expected: Hardware
+Reason: Keyboard malfunction, stuck keys
+Priority: Medium
+Sentiment: NEGATIVE
+
+[HARDWARE-003]
+Title: Laptop Battery Not Charging
+Description: My laptop battery won't charge. Plugged into charger for 2 hours but still showing 5% battery. Charger light is on but battery percentage not increasing. Battery may be dead.
+Expected: Hardware
+Reason: Battery charging failure, power issue
+Priority: High
+Sentiment: NEGATIVE
+
+[HARDWARE-004]
+Title: USB Ports Not Working
+Description: All USB ports on my laptop are not recognized. Tried connecting external hard drive and mouse but nothing shows up. All USB ports have same issue. Computer won't detect any USB devices.
+Expected: Hardware
+Reason: USB port failure, device recognition issue
+Priority: High
+Sentiment: NEGATIVE
+
+[HARDWARE-005]
+Title: Hard Drive Making Strange Noises
+Description: My hard drive is making clicking and beeping sounds. System is extremely slow. SMART status shows warnings. Possible hard drive failure imminent. Need to backup files and get replacement immediately!
+Expected: Hardware
+Reason: Hard drive failure warning, data risk, urgent backup
+Priority: Critical
+Sentiment: NEGATIVE
+
+[HARDWARE-006]
+Title: Monitor Not Detected by System
+Description: External monitor connected via HDMI but system not detecting it. Display settings show no second monitor. Tried different cable and USB-C adapter but still not recognized. What's the issue?
+Expected: Hardware
+Reason: Display driver issue, hardware recognition failure
+Priority: Medium
+Sentiment: NEGATIVE
+
+═══════════════════════════════════════════════════════════════════════════════
+8. EMAIL (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[EMAIL-001]
+Title: Email Not Sending - SMTP Timeout
+Description: Trying to send emails but getting timeout error. Error message: "SMTP server not responding on port 587". Cannot send any emails. Outgoing mail is completely blocked.
+Expected: Email
+Reason: SMTP delivery failure, outbound mail blocked
+Priority: High
+Sentiment: NEGATIVE
+
+[EMAIL-002]
+Title: Inbox Not Syncing
+Description: Inbox on desktop shows 100 new emails but mobile phone still shows old messages. Sync not working between devices. Calendar also not syncing. Getting out of sync messages.
+Expected: Email
+Reason: Email sync failure, device synchronization issue
+Priority: High
+Sentiment: NEGATIVE
+
+[EMAIL-003]
+Title: Email Attachments Download Corrupted
+Description: When downloading email attachments, files show 0 bytes and are corrupted. Cannot open downloaded attachments. Error: "File size mismatch". Tried different browsers but same issue.
+Expected: Email
+Reason: Attachment download failure, file corruption
+Priority: High
+Sentiment: NEGATIVE
+
+[EMAIL-004]
+Title: Spam Filter Too Aggressive
+Description: Spam filter is blocking legitimate business emails. Emails from important clients are marked as spam automatically. Whitelist feature not working. How do I fix this?
+Expected: Email
+Reason: Spam filter misconfiguration, legitimate email blocking
+Priority: High
+Sentiment: NEGATIVE
+
+[EMAIL-005]
+Title: Calendar Invite Not Accepted
+Description: Calendar is not accepting meeting invites. When I click "Accept" on meeting requests, nothing happens. Sync broken with Outlook. Cannot update calendar status.
+Expected: Email
+Reason: Calendar integration failure, meeting sync issue
+Priority: Medium
+Sentiment: NEGATIVE
+
+[EMAIL-006]
+Title: Email Search Not Working
+Description: Email search function returns no results even for emails I know exist. Searching for sender name or subject terms returns nothing. Search index may be corrupted.
+Expected: Email
+Reason: Search functionality failure, indexing issue
+Priority: Medium
+Sentiment: NEGATIVE
+
+═══════════════════════════════════════════════════════════════════════════════
+9. ACCESS / Permissions (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[ACCESS-001]
+Title: Folder Permission Denied
+Description: Cannot access the Finance folder on shared drive. Getting "Access Denied" error. Manager said they approved my access. Permission may not have been applied. Need urgent access to Finance reports.
+Expected: Access
+Reason: Folder permission issue, access control failure
+Priority: High
+Sentiment: NEGATIVE
+
+[ACCESS-002]
+Title: User Still Has Admin Access After Removal
+Description: User was removed from admin group 3 days ago but still has admin rights. Permission revocation didn't work. User still accessing sensitive system settings. Security risk!
+Expected: Access
+Reason: Permission revocation failure, access control bypass
+Priority: Critical
+Sentiment: NEGATIVE
+
+[ACCESS-003]
+Title: New Employee Cannot Access Shared Drives
+Description: New employee was added to company but cannot access any shared drives. No shared drive folders visible. Active Directory group membership issue? They cannot perform their job.
+Expected: Access
+Reason: New user provisioning failure, AD group issue
+Priority: High
+Sentiment: NEGATIVE
+
+[ACCESS-004]
+Title: Cannot Write to Shared Folder
+Description: I have read-only permission to shared folder but need write access to upload documents. Manager approved access change but system still shows read-only. How do I get write permission?
+Expected: Access
+Reason: Permission level issue, write access needed
+Priority: Medium
+Sentiment: NEGATIVE
+
+[ACCESS-005]
+Title: Group Policy Not Enforcing
+Description: Group policy applied to restrict software installation but users can still install any program. Policy not being enforced. Security controls not working as intended.
+Expected: Access
+Reason: Group policy enforcement failure, security control issue
+Priority: High
+Sentiment: NEGATIVE
+
+[ACCESS-006]
+Title: VPN Access Request
+Description: I'm a contractor needing temporary VPN access for 2 weeks. How do I request VPN credentials? What's the approval process? Need access to work remotely.
+Expected: Access
+Reason: Access request, new account provisioning
+Priority: Medium
+Sentiment: NEUTRAL
+
+═══════════════════════════════════════════════════════════════════════════════
+10. SERVICE REQUEST (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[SERVICE-001]
+Title: New User Email Setup Request
+Description: Please set up a new email account for John Doe, starting Monday. Email should be john.doe@company.com. He's in the Engineering department. Need to add him to internal mailing lists.
+Expected: ServiceRequest
+Reason: New user provisioning, email setup request
+Priority: Medium
+Sentiment: NEUTRAL
+
+[SERVICE-002]
+Title: New Laptop Hardware Request
+Description: I need a new development laptop for my new role. Specifications: Windows 11 Pro, Intel i9, 32GB RAM, 1TB SSD, dual monitors. Is this configuration approved? When can I get it?
+Expected: ServiceRequest
+Reason: Hardware provisioning request, new equipment
+Priority: Medium
+Sentiment: NEUTRAL
+
+[SERVICE-003]
+Title: Enable MFA on Account
+Description: Can you please enable Multi-Factor Authentication on my account? I want to use my authenticator app for 2FA. What's the setup process?
+Expected: ServiceRequest
+Reason: Security feature enablement request
+Priority: Medium
+Sentiment: NEUTRAL
+
+[SERVICE-004]
+Title: Conference Room Projector Installation
+Description: Conference room 401 needs a projector installed for video conferencing. Can IT schedule installation? We need it by Friday for client meeting.
+Expected: ServiceRequest
+Reason: Equipment installation request, facilities
+Priority: Medium
+Sentiment: NEUTRAL
+
+[SERVICE-005]
+Title: Office 365 License Upgrade Request
+Description: I need to upgrade my Office 365 license to include Teams premium features and advanced support. Current license is Business Basic, need Business Standard. Please process upgrade.
+Expected: ServiceRequest
+Reason: License upgrade request, software provisioning
+Priority: Low
+Sentiment: NEUTRAL
+
+[SERVICE-006]
+Title: Workstation Setup for New Hire
+Description: New employee is joining Monday. Need to set up: email account, VPN access, laptop, developer tools (Git, VS Code, Docker), and network printer access. When can we schedule this?
+Expected: ServiceRequest
+Reason: Comprehensive onboarding request, multiple provisioning tasks
+Priority: Medium
+Sentiment: NEUTRAL
+
+═══════════════════════════════════════════════════════════════════════════════
+EDGE CASES & MIXED SIGNALS (6 cases)
+═══════════════════════════════════════════════════════════════════════════════
+
+[EDGE-001]
+Title: VPN and Billing Issue Combined
+Description: Cannot connect to VPN and I was also charged twice on my last invoice. VPN timeout error and duplicate billing. Two problems in one ticket. Which gets priority?
+Expected: Network (primary) or Billing (secondary)
+Reason: Multiple issues, primary is VPN/Network
+Priority: High
+Sentiment: NEGATIVE
+
+[EDGE-002]
+Title: Multiple System Outages
+Description: Cannot access system. Email not working. Phone down. Everything broken! VPN timeout, database offline, email service down. This is critical business outage!
+Expected: Network or Infrastructure (choose primary)
+Reason: Multiple critical systems down, needs escalation
+Priority: Critical
+Sentiment: NEGATIVE
+
+[EDGE-003]
+Title: Vague Technical Problem
+Description: The thing is not working you know? Can't really explain it better. Just broken. Can you help me? System is slow maybe? Or network? Not sure.
+Expected: Software or Network (requires clarification)
+Reason: Vague description, low quality info
+Priority: Medium
+Sentiment: NEGATIVE
+
+[EDGE-004]
+Title: Positive Feedback
+Description: Just wanted to say your IT team did an amazing job fixing the database issue yesterday! Everything is working perfectly now. Keep up the great work team!
+Expected: ServiceRequest or General (not a problem)
+Reason: Positive feedback, not an issue
+Priority: Low
+Sentiment: POSITIVE
+
+[EDGE-005]
+Title: Security + Access Permission
+Description: I think there's a phishing email BUT I also don't have permission to access the security report folder. Two issues here.
+Expected: Security (primary, more urgent)
+Reason: Mixed issues, security is critical
+Priority: Critical
+Sentiment: NEGATIVE
+
+[EDGE-006]
+Title: Very Long Rambling Issue
+Description: So basically I was trying to work this morning and my internet connection seemed slow but also my laptop battery wasn't charging and the keyboard had some sticky keys, and also I couldn't login because my password might have reset, and the monitor seems to have some lines on it, and I'm not sure if it's related but I also noticed my email wasn't sending...
+Expected: Multiple (Hardware, Network, Auth, Email)
+Reason: Multiple unrelated issues, needs triage
+Priority: Various
+Sentiment: NEGATIVE
+
